@@ -43,19 +43,10 @@ I'm a software developer in training who solves problems in **C++**, thinks in *
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![APScheduler](https://img.shields.io/badge/APScheduler-2563eb?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
-Multi-tenant defect tracking platform for substation maintenance, built during my POWERGRID internship to replace logbooks and spreadsheets.
-
-- Per-sector workspaces with region → substation → bay → equipment hierarchies
-- 4-level RBAC (Head, Manager, Engineer, Viewer)
-- Defect lifecycle (Open → In Progress → Resolved), 4 priority levels, engineer assignment, and a transactional audit log of every status change
-- Dashboard with open, overdue, and resolved-today counts plus priority/status breakdowns
-- Security: bcrypt hashing, CSRF protection, OTP password reset via time-limited Fernet tokens
-- Automated daily/weekly/monthly reminder emails (APScheduler)
-- Deployed with Docker Compose (`nginx` + `gunicorn` + `MySQL 8`), covered by a `pytest` suite
+Multi-tenant defect tracking platform built during my POWERGRID internship to replace logbooks and spreadsheets. Includes 4-level RBAC, transactional audit logs, secure auth, scheduled email reminders, and a Dockerized deployment.
 
 ### [Relative Grade Analyzer](https://github.com/Tejbir7/RelativeGradeAnalyzer)
 
@@ -63,21 +54,15 @@ Multi-tenant defect tracking platform for substation maintenance, built during m
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 ![GoogleTest](https://img.shields.io/badge/GoogleTest-4285F4?style=flat-square&logo=google&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![OpenXLSX](https://img.shields.io/badge/OpenXLSX-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
-Modular grading engine using the **Strategy pattern**, so new grading policies (Linear, Bell Curve) plug in without touching core logic.
-
-- Grading, statistics, and reporting split into independent, unit-testable modules
-- CI builds and tests on every push via GitHub Actions + GoogleTest
-- Reproducible Excel import/export with OpenXLSX
+Modular grading engine built with the Strategy pattern so new grading policies plug in without touching core logic. Includes CI-driven unit tests and Excel import/export.
 
 ### [Quarter-Car ABS Control & Simulation](https://github.com/Tejbir7/AntiLockBrakingSystem_mcs)
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
 ![Simulink](https://img.shields.io/badge/Simulink-0076A8?style=flat-square)
-![Control Systems](https://img.shields.io/badge/Control%20Systems-111827?style=flat-square)
 
-Nonlinear quarter-car Anti-Lock Braking System simulation comparing LQR, pole placement, a hybrid Luenberger + accelerometer observer, and an industry-style hysteresis relay ABS across dry, wet, and perturbed road scenarios.
+MATLAB/Simulink control-systems project comparing LQR, pole placement, and relay-based ABS on a nonlinear quarter-car model.
 
 ---
 
@@ -89,7 +74,7 @@ Nonlinear quarter-car Anti-Lock Braking System simulation comparing LQR, pole pl
   </a>
 </p>
 
-**450+ problems** solved across LeetCode and other platforms, primarily in **C++**. All coding profiles in one place: [Codolio](https://codolio.com/profile/tejbir7) · [LeetCode](https://leetcode.com/u/TejbirSingh7/)
+**450+ problems** solved, primarily in **C++**. My solutions, organized by topic, are in [DSA-Solved](https://github.com/Tejbir7/DSA-Solved). All coding profiles: [Codolio](https://codolio.com/profile/tejbir7) · [LeetCode](https://leetcode.com/u/TejbirSingh7/)
 
 ---
 
