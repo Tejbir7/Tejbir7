@@ -8,17 +8,18 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/tejbirsingh7"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:tejbirs.ic.24@nitj.ac.in"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://codolio.com/profile/YOUR_CODOLIO"><img src="https://img.shields.io/badge/Codolio-111827?style=for-the-badge" alt="Codolio" /></a>
+  <a href="https://codolio.com/profile/tejbir7"><img src="https://img.shields.io/badge/Codolio-111827?style=for-the-badge" alt="Codolio" /></a>
+  <a href="https://leetcode.com/u/TejbirSingh7/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </p>
 
 <p align="center">
-  <a href="#-about-me">About</a> ·
-  <a href="#-featured-projects">Projects</a> ·
-  <a href="#-problem-solving">Problem Solving</a> ·
-  <a href="#%EF%B8%8F-tech-stack">Tech Stack</a> ·
-  <a href="#-lets-connect">Contact</a>
+  <a href="#about-me">About</a> ·
+  <a href="#featured-projects">Projects</a> ·
+  <a href="#problem-solving">Problem Solving</a> ·
+  <a href="#tech-stack">Tech Stack</a> ·
+  <a href="#lets-connect">Contact</a>
 </p>
 
 ---
@@ -27,17 +28,17 @@
 
 I'm a software developer in training who solves problems in **C++**, thinks in **data structures and algorithms**, and builds **backend systems** that are tested, containerized, and deployed with CI. I study Instrumentation & Control Engineering at **NIT Jalandhar**, and I'm now focused on software engineering roles.
 
--  **450+ DSA problems** solved across LeetCode and other platforms (max rating: **1632**)
--  **Modern C++**: OOP, design patterns, CMake, GoogleTest, GitHub Actions
--  **Backend**: Flask, SQLAlchemy, MySQL, REST APIs, role-based access, Docker Compose, automated testing
--  **Industry exposure**: interned at **POWERGRID NR-II (Amritsar)**, where I built a defect management system for substation maintenance
--  **Beyond code**: NCC Volunteer Cadet, Spice Society management team, college football and marathons
+- **450+ DSA problems** solved across LeetCode and other platforms
+- **Modern C++**: OOP, design patterns, CMake, GoogleTest, GitHub Actions
+- **Backend**: Flask, SQLAlchemy, MySQL, REST APIs, role-based access, Docker Compose, automated testing
+- **Industry exposure**: interned at **POWERGRID NR-II (Amritsar)**, where I built a defect management system for substation maintenance
+- **Beyond code**: NCC Volunteer Cadet, Spice Society management team, college football and marathons
 
 ---
 
 ## Featured Projects
 
-###  [PowerGrid Defect Priority Management System](https://github.com/Tejbir7/powergrid-defect-priority-management-system)
+### [PowerGrid Defect Priority Management System](https://github.com/Tejbir7/powergrid-defect-priority-management-system)
 
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -56,7 +57,7 @@ Multi-tenant defect tracking platform for substation maintenance, built during m
 - Automated daily/weekly/monthly reminder emails (APScheduler)
 - Deployed with Docker Compose (`nginx` + `gunicorn` + `MySQL 8`), covered by a `pytest` suite
 
-###  [Relative Grade Analyzer](https://github.com/Tejbir7/RelativeGradeAnalyzer)
+### [Relative Grade Analyzer](https://github.com/Tejbir7/RelativeGradeAnalyzer)
 
 ![C++](https://img.shields.io/badge/Modern%20C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
@@ -70,7 +71,7 @@ Modular grading engine using the **Strategy pattern**, so new grading policies (
 - CI builds and tests on every push via GitHub Actions + GoogleTest
 - Reproducible Excel import/export with OpenXLSX
 
-###  [Quarter-Car ABS Control & Simulation](https://github.com/Tejbir7/AntiLockBrakingSystem_mcs)
+### [Quarter-Car ABS Control & Simulation](https://github.com/Tejbir7/AntiLockBrakingSystem_mcs)
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
 ![Simulink](https://img.shields.io/badge/Simulink-0076A8?style=flat-square)
@@ -82,12 +83,13 @@ Nonlinear quarter-car Anti-Lock Braking System simulation comparing LQR, pole pl
 
 ## Problem Solving
 
-| | |
-|---|---|
-| **Problems solved** | 450+ across LeetCode and other platforms |
-| **Max rating** | 1632 |
-| **Primary language** | C++ |
-| **Profile** | [Codolio](https://codolio.com/profile/YOUR_CODOLIO) |
+<p align="center">
+  <a href="https://leetcode.com/u/TejbirSingh7/">
+    <img src="https://leetcard.jacoblin.cool/TejbirSingh7?theme=dark&font=Karla&ext=heatmap" alt="LeetCode stats" />
+  </a>
+</p>
+
+**450+ problems** solved across LeetCode and other platforms, primarily in **C++**. All coding profiles in one place: [Codolio](https://codolio.com/profile/tejbir7) · [LeetCode](https://leetcode.com/u/TejbirSingh7/)
 
 ---
 
@@ -119,7 +121,7 @@ Nonlinear quarter-car Anti-Lock Braking System simulation comparing LQR, pole pl
 
 ## Let's Connect
 
-I'm looking for **SDE internship and entry-level opportunities** in backend and C++ software development. Reach me at [tejbirs.ic.24@nitj.ac.in](mailto:tejbirs.ic.24@nitj.ac.in) or on [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN).
+I'm looking for **SDE internship and full-time opportunities** in backend and C++ software development. Reach me at [tejbirs.ic.24@nitj.ac.in](mailto:tejbirs.ic.24@nitj.ac.in) or on [LinkedIn](https://www.linkedin.com/in/tejbirsingh7).
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=80&section=footer" width="100%" alt="Footer" />
