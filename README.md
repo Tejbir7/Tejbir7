@@ -23,21 +23,21 @@
 
 ---
 
-## 👋 About Me
+## About Me
 
 I'm a software developer in training who solves problems in **C++**, thinks in **data structures and algorithms**, and builds **backend systems** that are tested, containerized, and deployed with CI. I study Instrumentation & Control Engineering at **NIT Jalandhar**, and I'm now focused on software engineering roles.
 
-- 🧩 **450+ DSA problems** solved across LeetCode and other platforms (max rating: **1632**)
-- ⚙️ **Modern C++**: OOP, design patterns, CMake, GoogleTest, GitHub Actions
-- 🌐 **Backend**: Flask, SQLAlchemy, MySQL, REST APIs, role-based access, Docker Compose, automated testing
-- 🏭 **Industry exposure**: interned at **POWERGRID NR-II (Amritsar)**, where I built a defect management system for substation maintenance
-- 🎖️ **Beyond code**: NCC Volunteer Cadet, Spice Society management team, college football and marathons
+-  **450+ DSA problems** solved across LeetCode and other platforms (max rating: **1632**)
+-  **Modern C++**: OOP, design patterns, CMake, GoogleTest, GitHub Actions
+-  **Backend**: Flask, SQLAlchemy, MySQL, REST APIs, role-based access, Docker Compose, automated testing
+-  **Industry exposure**: interned at **POWERGRID NR-II (Amritsar)**, where I built a defect management system for substation maintenance
+-  **Beyond code**: NCC Volunteer Cadet, Spice Society management team, college football and marathons
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### ⚡ [PowerGrid Defect Priority Management System](https://github.com/Tejbir7/powergrid-defect-priority-management-system)
+###  [PowerGrid Defect Priority Management System](https://github.com/Tejbir7/powergrid-defect-priority-management-system)
 
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -56,7 +56,7 @@ Multi-tenant defect tracking platform for substation maintenance, built during m
 - Automated daily/weekly/monthly reminder emails (APScheduler)
 - Deployed with Docker Compose (`nginx` + `gunicorn` + `MySQL 8`), covered by a `pytest` suite
 
-### 📊 [Relative Grade Analyzer](https://github.com/Tejbir7/RelativeGradeAnalyzer)
+###  [Relative Grade Analyzer](https://github.com/Tejbir7/RelativeGradeAnalyzer)
 
 ![C++](https://img.shields.io/badge/Modern%20C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
@@ -70,7 +70,7 @@ Modular grading engine using the **Strategy pattern**, so new grading policies (
 - CI builds and tests on every push via GitHub Actions + GoogleTest
 - Reproducible Excel import/export with OpenXLSX
 
-### 🚗 [Quarter-Car ABS Control & Simulation](https://github.com/Tejbir7/AntiLockBrakingSystem_mcs)
+###  [Quarter-Car ABS Control & Simulation](https://github.com/Tejbir7/AntiLockBrakingSystem_mcs)
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
 ![Simulink](https://img.shields.io/badge/Simulink-0076A8?style=flat-square)
@@ -80,7 +80,7 @@ Nonlinear quarter-car Anti-Lock Braking System simulation comparing LQR, pole pl
 
 ---
 
-## 🧠 Problem Solving
+## Problem Solving
 
 | | |
 |---|---|
@@ -91,7 +91,7 @@ Nonlinear quarter-car Anti-Lock Braking System simulation comparing LQR, pole pl
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Area | Tools |
 |---|---|
@@ -108,7 +108,7 @@ Nonlinear quarter-car Anti-Lock Braking System simulation comparing LQR, pole pl
 
 ---
 
-## 📈 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Tejbir7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
@@ -117,7 +117,7 @@ Nonlinear quarter-car Anti-Lock Braking System simulation comparing LQR, pole pl
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 I'm looking for **SDE internship and entry-level opportunities** in backend and C++ software development. Reach me at [tejbirs.ic.24@nitj.ac.in](mailto:tejbirs.ic.24@nitj.ac.in) or on [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN).
 
