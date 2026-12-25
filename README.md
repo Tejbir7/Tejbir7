@@ -93,14 +93,6 @@ MATLAB/Simulink control-systems project comparing LQR, pole placement, and relay
   <img src="https://skillicons.dev/icons?i=cpp,c,java,py,mysql,sqlite,flask,docker,nginx,cmake,git,github,githubactions,linux,matlab,vscode" alt="Tech stack icons" />
 </p>
 
----
-
-## GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats-iota-three-81.vercel.app/api?username=Tejbir7&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats-iota-three-81.vercel.app/api/top-langs/?username=Tejbir7&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top languages" />
-</p>
 
 ---
 
