@@ -97,9 +97,11 @@ MATLAB/Simulink control-systems project comparing LQR, pole placement, and relay
 
 ## GitHub Stats
 
+## GitHub Stats
+
 <p align="center">
-  <img height="170" src="[https://github-readme-stats.vercel.app/api?username=Tejbir7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats-iota-three-81.vercel.app)" alt="GitHub stats" />
-  <img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Tejbir7&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats-iota-three-81.vercel.app)" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats-iota-three-81.vercel.app/api?username=Tejbir7&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats-iota-three-81.vercel.app/api/top-langs/?username=Tejbir7&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top languages" />
 </p>
 
 ---
